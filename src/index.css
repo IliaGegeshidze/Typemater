@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #f16718;
+  --color-brand-light: #ff8b62;
+  --color-navy: #162542;
+  --color-slate-blue: #7b8aad;
+  --color-mist: #e8eff2;
+}
+
+@layer base {
+  body {
+    @apply bg-white font-medium text-navy antialiased;
+  }
+}
